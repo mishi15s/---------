@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .rectangle
+        {
+            border: 1px solid black;
+            width: 200px;
+            height: 200px;
+            margin: auto;
+        }
+    </style>
+</head>
+<body>
+    <h1>MAKE CHANGES TO RECTANGLE</h1>
+    <div class="rectangle"></div>
+    <div class="buttons">
+        <button onclick="circle()">MAKE CIRCLE</button>
+        <button onclick="abchide()">HIDE</button>
+        <button onclick="abcshow()">SHOW</button>
+    </div>
+    <script>
+        let div=document.querySelector(".rectangle")
+        function circle()
+        {
+            div.style.borderRadius="50%"
+        }
+        div.onmouseenter=function ()
+    {
+      div.style.background="red"  
+    }
+    div.onmouseout=function ()
+    {
+        div.style.background="white"
+    }
+    function abchide()
+    {
+        div.style.display="none"
+    }
+     function abcshow() {
+            div.style.display = "block"
+        }
+        </script>
+</body>
+</html>
